@@ -8,10 +8,10 @@
 <body>
     <h1>LockIn League</h1>
     <p>A gamified productivity app for anyone who wants to focus.</p>
+    
+    <!--TIMER-->
     <h2>Choose Focus Mode</h2>
-
     <label for="timer">Timer Mode:</label>
-
     <select id="timer">
         <option value="25-5">Pomodoro - 25 min focus / 5 min break</option>
         <option value="50-10">Deep Work - 50 min focus / 10 min break</option>
@@ -29,11 +29,38 @@
         <input type="number" id="breaktime" placeholder="Enter break time">
     </div>
 
-<br>
+    <br>
 
+    <!--COINS-->
+    <p>🪙 Focus Coins: <span id="coins">0</span></p>
+    <p>Coin rules: +2 to start, +1 per focus minute, +5 on completion, -2 per extra break minute.</p>
+    <!--DISPLAYING TIMER-->
+    <p id="timerdisplay">Time left: not started</p>
+    <div id="startarea">
     <button id="startbutton"
     onclick="startfocus()">Start Focus Timer</button>
-    <p id="message">Ready to lock in?</p>
+    </div>
+    <div id="focusarea" style="display:none;">
+        <button id="takebreakbutton" onclick="showbreakoptions()">Take a Break</button>
+        <button id="stopbutton" onclick="stopsession()">Stop Session</button>
+        <button id="restartbutton" onclick="restartsession()">Restart Session</button></div>
+
+  <div id="breakoptions" style="display: none;">
+    <h3>Choose Break Type</h3>
+
+    <label for="breakminutes">Break minutes:</label>
+    <input type="number" id="breakminutes" placeholder="Enter break time">
+
+    <br><br>
+    <button onclick="starttimedbreak()">Start Timed Break</button>
+    <button onclick="endtimedbreak()">End Timed Break</button>
+    <button onclick="startopenbreak()">Start Open Break</button>
+    <button onclick="endopenbreak()">End Open Break</button>
+  </div>
+
+  <p id="message">Ready to lock in?</p>
+
+
     <script src="script.js"></script>
 </body>
 </html>
