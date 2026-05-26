@@ -113,8 +113,6 @@
   </div>
 </div>
 
-  </div>
-
   <div class="featuregrid">
     <div class="featurecard" onclick="openfeature('private')">
       <h3>👥 Private Group</h3>
@@ -149,6 +147,144 @@
 
   <p id="homeinfo"></p>
 </div>
+<!-- to do list section -->
+<div id="todosection" class="featuresection" style="display: none;">
+  <button class="backbutton" onclick="backhome()">← Back to Dashboard</button>
+
+  <h1 class="pagetitle">✅ To-do List</h1>
+
+  <div id="todolist" class="todolist">
+    <p class="emptystate">No tasks yet. Add something to your list.</p>
+  </div>
+
+  <div class="addtodo">
+    <input type="text" id="todoinput" placeholder="Add to your list" onkeydown="entertodo(event)">
+    <button onclick="addtodo()">Add</button>
+  </div>
+</div>
+
+<!-- daily journal section -->
+<div id="journalsection" class="featuresection" style="display: none;">
+  <button class="backbutton" onclick="backhome()">← Back to Dashboard</button>
+
+  <h1 class="pagetitle">📝 Daily Journal</h1>
+
+  <div id="journalentries" class="journalentries">
+    <p class="journalempty">No entries yet</p>
+  </div>
+
+  <button class="pencilbutton" onclick="openjournalform()">✏️</button>
+
+
+  <div id="journalform" class="journalform" style="display: none;">
+    <button class="backbutton" onclick="closejournalform()">← Back to Entries</button>
+    <h2>New Entry</h2>
+
+    <input type="text" id="journalheading" placeholder="Heading">
+
+    <div class="ratingrow">
+      <p>Focus</p>
+      <div class="stars" id="focusstars">
+        <span onclick="setrating('focus', 1)">☆</span>
+        <span onclick="setrating('focus', 2)">☆</span>
+        <span onclick="setrating('focus', 3)">☆</span>
+        <span onclick="setrating('focus', 4)">☆</span>
+        <span onclick="setrating('focus', 5)">☆</span>
+      </div>
+    </div>
+
+    <div class="ratingrow">
+      <p>Satisfaction</p>
+      <div class="stars" id="satisfactionstars">
+        <span onclick="setrating('satisfaction', 1)">☆</span>
+        <span onclick="setrating('satisfaction', 2)">☆</span>
+        <span onclick="setrating('satisfaction', 3)">☆</span>
+        <span onclick="setrating('satisfaction', 4)">☆</span>
+        <span onclick="setrating('satisfaction', 5)">☆</span>
+      </div>
+    </div>
+
+    <div class="ratingrow">
+      <p>Concentration</p>
+      <div class="stars" id="concentrationstars">
+        <span onclick="setrating('concentration', 1)">☆</span>
+        <span onclick="setrating('concentration', 2)">☆</span>
+        <span onclick="setrating('concentration', 3)">☆</span>
+        <span onclick="setrating('concentration', 4)">☆</span>
+        <span onclick="setrating('concentration', 5)">☆</span>
+      </div>
+    </div>
+
+    <textarea id="journaltext" placeholder="Write your entry..."></textarea>
+
+    <button class="primarybutton" onclick="savejournal()">Save Entry</button>
+  </div>
+</div>
+
+<!-- achievements section -->
+<div id="achievementssection" class="featuresection" style="display: none;">
+  <button class="backbutton" onclick="backhome()">← Back to Dashboard</button>
+
+  <h1 class="pagetitle">🏆 Achievements</h1>
+
+  <div class="achievementgrid">
+    <div class="achievementbox">
+      <h3>🏆 Weekly Achievement</h3>
+      <p>No achievement yet</p>
+    </div>
+
+    <div class="achievementbox">
+      <h3>🔥 Longest Focus Session</h3>
+      <p id="longestfocus">0 minutes</p>
+    </div>
+
+    <div class="achievementbox">
+      <h3>🔁 Comeback Badge</h3>
+      <p id="comebackbadge">Not unlocked yet</p>
+    </div>
+
+    <div class="achievementbox">
+      <h3>📚 Most Studied Mode</h3>
+      <p>No sessions yet</p>
+    </div>
+
+    <div class="achievementbox">
+      <h3>🪙 Coins Left</h3>
+      <p id="achievementcoins">0 coins</p>
+    </div>
+
+    <div class="achievementbox">
+      <h3>👥 Best Group</h3>
+      <p>No group activity yet</p>
+    </div>
+  </div>
+</div>
+
+<!-- coin rules section -->
+<div id="coinrulessection" class="featuresection" style="display: none;">
+  <button class="backbutton" onclick="backhome()">← Back to Dashboard</button>
+
+  <div class="rulespage">
+    <h1 class="pagetitle">Coin Rules</h1>
+
+    <p class="rulesintro">
+      Focus Coins are used to reward completed focus time and make extra breaks intentional.
+    </p>
+
+    <ul class="ruleslist">
+      <li><strong>Login bonus:</strong> You get +15 coins when you enter the app.</li>
+      <li><strong>Starting a focus session:</strong> You get +2 coins when you start a session.</li>
+      <li><strong>Focus reward:</strong> You get +1 coin for every completed focus minute.</li>
+      <li><strong>Full focus bonus:</strong> You get +5 coins if you complete the session without taking an extra break.</li>
+      <li><strong>Comeback bonus:</strong> You get +2 coins if you take a break but still complete the session.</li>
+      <li><strong>Extra break tax:</strong> You lose -2 coins for every extra break minute used during focus.</li>
+      <li><strong>Timed break:</strong> You only lose coins for the actual break time used.</li>
+      <li><strong>Stopping a session:</strong> If you stop a session, only coins earned in that current session are removed.</li>
+      <li><strong>Restarting a session:</strong> Restarting removes coins earned in the current session and starts a fresh focus session.</li>
+    </ul>
+  </div>
+</div>
+
 <!-- solo timer-->
 <div id="timersection" style="display: none;">
     <button class="backbutton" onclick="backhome()">← Back to Dashboard</button>
