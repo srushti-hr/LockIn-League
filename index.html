@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LockIn League</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>LockIn League</h1>
+    <p>A gamified productivity app for anyone who wants to focus.</p>
+    <h2>Choose Focus Mode</h2>
+
+    <label for="timer">Timer Mode:</label>
+
+    <select id="timer">
+        <option value="25-5">Pomodoro - 25 min focus / 5 min break</option>
+        <option value="50-10">Deep Work - 50 min focus / 10 min break</option>
+        <option value="custom">Custom</option>
+    </select>
+
+    <div id="customtimer">
+        <p>Custom Timer</p>
+
+        <label for="focustime">Focus minutes:</label>
+        <input type="number" id="focustime" placeholder="Enter focus time">
+
+        <br><br>
+        <label for="breaktime">Break minutes:</label>
+        <input type="number" id="breaktime" placeholder="Enter break time">
+    </div>
+
+<br>
+
+    <button id="startbutton"
+    onclick="startfocus()">Start Focus Timer</button>
+    <p id="message">Ready to lock in?</p>
+    <script src="script.js"></script>
+</body>
+</html>
