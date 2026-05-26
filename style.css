@@ -100,3 +100,204 @@ button {
   text-align: center;
   margin-top: 15px;
 }
+
+/* home page */
+#homepage {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ffe4ec, #dff5d8);
+  padding: 25px;
+  box-sizing: border-box;
+}
+
+/* top bar */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+/* profile area */
+.profilearea {
+  position: relative;
+}
+
+/* profile circle */
+.profilecircle {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  color: #3f7d58;
+  border: 2px solid #3f7d58;
+  font-weight: 700;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+}
+
+/* profile dropdown */
+.profilemenu {
+  display: none;
+  position: absolute;
+  top: 58px;
+  left: 0;
+  width: 190px;
+  background-color: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(31, 41, 55, 0.14);
+  padding: 12px;
+  text-align: left;
+  z-index: 10;
+}
+
+.profilemenu p {
+  margin: 10px;
+  font-size: 14px;
+}
+
+.createdby {
+  color: #6b7280;
+  border-top: 1px solid #e5e7eb;
+  padding-top: 10px;
+}
+
+/* coins top right */
+.coinpill {
+  background-color: #ffffff;
+  color: #1f2937;
+  padding: 12px 18px;
+  border-radius: 999px;
+  font-weight: 700;
+  box-shadow: 0 10px 25px rgba(31, 41, 55, 0.10);
+}
+
+/* dashboard */
+.dashboard {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* achievement*/
+
+.streakcard {
+  background-color: #ffffff;
+  border-radius: 24px;
+  padding: 24px;
+  margin-bottom: 22px;
+  box-shadow: 0 12px 30px rgba(31, 41, 55, 0.10);
+}
+/* weekly achievement text */
+.weeklyachievement {
+  text-align: center;
+  color: #3f7d58;
+  font-weight: 700;
+  font-size: 16px;
+  margin: 5px 0 18px;
+}
+
+/*streak chart*/
+.chartarea {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.yaxis {
+  height: 130px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #6b7280;
+  font-size: 12px;
+  padding-bottom: 24px;
+}
+
+.streakchart {
+  height: 140px;
+  flex: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-around;
+  gap: 10px;
+  border-left: 2px solid #d1d5db;
+  border-bottom: 2px solid #d1d5db;
+  padding: 10px 10px 0;
+}
+
+.barbox {
+  width: 44px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.bar {
+  width: 24px;
+  background-color: #3f7d58;
+  border-radius: 10px 10px 0 0;
+}
+
+.barbox p {
+  font-size: 11px;
+  margin: 6px 0 0;
+}
+
+/*features*/
+.featuregrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+.featurecard {
+  background-color: rgba(255, 255, 255, 0.78);
+  border-radius: 26px;
+  padding: 28px;
+  min-height: 125px;
+  text-align: left;
+  box-shadow: 0 10px 24px rgba(31, 41, 55, 0.08);
+  border: 1px solid rgba(63, 125, 88, 0.18);
+  cursor: pointer;
+}
+
+.featurecard:hover {
+  background-color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.featurecard h3 {
+  margin-top: 0;
+  color: #1f2937;
+  font-size: 20px;
+}
+
+.featurecard p {
+  color: #6b7280;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* home info message */
+#homeinfo {
+  text-align: center;
+  font-weight: 600;
+  color: #3f7d58;
+  margin-top: 20px;
+}
+
+/* back button */
+.backbutton {
+  background-color: #ffffff;
+  color: #3f7d58;
+  border: 2px solid #3f7d58;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.backbutton:hover {
+  background-color: #dff5d8;
+}

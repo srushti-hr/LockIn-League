@@ -8,19 +8,7 @@
 <body>
     <!-- login page -->
 <div id="loginpage" class="loginpage">
-<div id="loginpage" class="loginpage">
 
-  <!-- decorative stickers -->
-  <span class="sticker stickerone">📚</span>
-  <span class="sticker stickertwo">✏️</span>
-  <span class="sticker stickerthree">⏰</span>
-  <span class="sticker stickerfour">🌱</span>
-  <span class="sticker stickerfive">🪙</span>
-
-  <div class="logincard">
-    ...
-  </div>
-</div>
   <div class="logincard">
     <h1>LockIn League</h1>
 
@@ -51,6 +39,119 @@
 
     <!-- home page -->
     <div id="homepage" style="display: none;">
+        <!-- top bar -->
+<div class="topbar">
+  <div class="profilearea">
+    <button class="profilecircle" onclick="toggleprofilemenu()">S</button>
+
+    <div id="profilemenu" class="profilemenu">
+      <p onclick="openfeature('profile')">👤 Profile</p>
+      <p onclick="openfeature('coinrules')">🪙 Coin Rules</p>
+      <p onclick="openfeature('help')">❔ Help</p>
+      <p onclick="openfeature('contact')">📩 Contact Us</p>
+      <p class="createdby">Created by Srushti</p>
+    </div>
+  </div>
+
+  <div class="coinpill">
+    🪙 <span id="coins">0</span>
+  </div>
+</div>
+
+<!-- home dashboard -->
+<div id="dashboard" class="dashboard">
+  <p id="weeklyachievement" class="weeklyachievement">No achievement yet</p>
+  <div class="streakcard">
+  <h2>Focus Streak</h2>
+  <p class="chartlabel">Hours focused this week</p>
+
+  <div class="chartarea">
+    <div class="yaxis">
+      <span>4h</span>
+      <span>3h</span>
+      <span>2h</span>
+      <span>1h</span>
+      <span>0h</span>
+    </div>
+
+    <div class="streakchart">
+      <div class="barbox">
+        <div class="bar" style="height: 35%;"></div>
+        <p>Mon</p>
+      </div>
+
+      <div class="barbox">
+        <div class="bar" style="height: 55%;"></div>
+        <p>Tue</p>
+      </div>
+
+      <div class="barbox">
+        <div class="bar" style="height: 25%;"></div>
+        <p>Wed</p>
+      </div>
+
+      <div class="barbox">
+        <div class="bar" style="height: 70%;"></div>
+        <p>Thu</p>
+      </div>
+
+      <div class="barbox">
+        <div class="bar" style="height: 45%;"></div>
+        <p>Fri</p>
+      </div>
+
+      <div class="barbox">
+        <div class="bar" style="height: 20%;"></div>
+        <p>Sat</p>
+      </div>
+
+      <div class="barbox">
+        <div class="bar" style="height: 60%;"></div>
+        <p>Sun</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+  </div>
+
+  <div class="featuregrid">
+    <div class="featurecard" onclick="openfeature('private')">
+      <h3>👥 Private Group</h3>
+      <p>Start studying with your own squad.</p>
+    </div>
+
+    <div class="featurecard" onclick="openfeature('public')">
+      <h3>🌍 Public Group</h3>
+      <p>Join focus rooms based on your category.</p>
+    </div>
+
+    <div class="featurecard" onclick="openfeature('solo')">
+      <h3>📚 Solo Focus</h3>
+      <p>Study alone with timer, coins, and breaks.</p>
+    </div>
+
+    <div class="featurecard" onclick="openfeature('journal')">
+      <h3>📝 Daily Journal</h3>
+      <p>Reflect on what you did and what to improve.</p>
+    </div>
+
+    <div class="featurecard" onclick="openfeature('todo')">
+      <h3>✅ To-do List</h3>
+      <p>Keep a simple list of tasks for the day.</p>
+    </div>
+
+    <div class="featurecard" onclick="openfeature('achievements')">
+      <h3>🏆 Achievements</h3>
+      <p>See comeback, best focus, and group records.</p>
+    </div>
+  </div>
+
+  <p id="homeinfo"></p>
+</div>
+<!-- solo timer-->
+<div id="timersection" style="display: none;">
+    <button class="backbutton" onclick="backhome()">← Back to Dashboard</button>
     <!--TIMER-->
     <h2>Choose Focus Mode</h2>
     <label for="timer">Timer Mode:</label>
@@ -72,10 +173,7 @@
     </div>
 
     <br>
-
-    <!--COINS-->
-    <p>🪙 Focus Coins: <span id="coins">0</span></p>
-    <p>Coin rules: +2 to start, +1 per focus minute, +5 on completion, -2 per extra break minute.</p>
+    
     <!--DISPLAYING TIMER-->
     <p id="timerdisplay">Time left: not started</p>
     <div id="startarea">
@@ -101,6 +199,7 @@
   </div>
 
   <p id="message">Ready to lock in?</p>
+  </div>
 
 </div>
     <script src="script.js"></script>

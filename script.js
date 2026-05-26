@@ -146,7 +146,6 @@ function showbreakoptions() {
   breakoptions.style.display = "block";
 }
 
-//timed break
 // timed break
 function starttimedbreak() {
   let breakminutes = Number(document.getElementById("breakminutes").value);
@@ -338,4 +337,63 @@ function stopsession() {
 function restartsession() {
   stopsession();
   startfocus();
+}
+
+// profile menu
+function toggleprofilemenu() {
+  let profilemenu = document.getElementById("profilemenu");
+
+  if (profilemenu.style.display == "block") {
+    profilemenu.style.display = "none";
+  } 
+  else {
+    profilemenu.style.display = "block";
+  }
+}
+
+// home features
+function openfeature(feature) {
+  let dashboard = document.getElementById("dashboard");
+  let timersection = document.getElementById("timersection");
+  let homeinfo = document.getElementById("homeinfo");
+
+  timersection.style.display = "none";
+
+  if (feature == "solo") {
+    dashboard.style.display = "none";
+    timersection.style.display = "block";
+  } 
+  else if (feature == "private") {
+    homeinfo.innerText = "Private Group section will include room code, squad goals, and leaderboards.";
+  } 
+  else if (feature == "public") {
+    homeinfo.innerText = "Public Group section will include category-based focus rooms.";
+  } 
+  else if (feature == "journal") {
+    homeinfo.innerText = "Daily Journal will help you reflect on your focus and improvements.";
+  } 
+  else if (feature == "todo") {
+    homeinfo.innerText = "To-do List will help you quickly manage daily tasks.";
+  } 
+  else if (feature == "achievements") {
+    homeinfo.innerText = "Achievements will show comeback badges, best focus records, and weekly wins.";
+  } 
+  else if (feature == "profile") {
+    homeinfo.innerText = "Profile section will allow username and basic details editing.";
+  } 
+  else if (feature == "coinrules") {
+    homeinfo.innerText = "Coin Rules: +2 to start, +1 per focus minute, +5 for full completion, +2 comeback bonus, -2 per extra break minute.";
+  } 
+  else if (feature == "help") {
+    homeinfo.innerText = "Help section will explain how to use focus sessions, breaks, coins, and groups.";
+  } 
+  else if (feature == "contact") {
+    homeinfo.innerText = "Contact Us section will be added later.";
+  }
+}
+// back to dashboard
+function backhome() {
+  document.getElementById("timersection").style.display = "none";
+  document.getElementById("dashboard").style.display = "block";
+  document.getElementById("profilemenu").style.display = "none";
 }
