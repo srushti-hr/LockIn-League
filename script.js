@@ -10,6 +10,39 @@ let openbreakseconds = 0;
 let timedbreakseconds = 0;
 let timedbreaklimit = 0;
 
+// login
+function login() {
+  let email = document.getElementById("email").value;
+  let username = document.getElementById("username").value;
+  let dob = document.getElementById("dob").value;
+  let loginmessage = document.getElementById("loginmessage");
+
+  if (email == "" || username == "" || dob == "") {
+    loginmessage.innerText = "Please fill all details before entering.";
+    return;
+  }
+
+  coins = 15;
+  document.getElementById("coins").innerText = coins;
+
+  document.getElementById("loginpage").style.display = "none";
+  document.getElementById("homepage").style.display = "block";
+
+  document.getElementById("message").innerText = "Welcome, " + username + "! +15 login bonus coins added.";
+}
+//showing custom timer only when custom is selected
+function checktimer() {
+  let timer = document.getElementById("timer").value;
+  let customtimer = document.getElementById("customtimer");
+
+  if (timer == "custom") {
+    customtimer.style.display = "block";
+  } 
+  else {
+    customtimer.style.display = "none";
+  }
+}
+
 //focus session
 function startfocus() {
   let timer = document.getElementById("timer").value;

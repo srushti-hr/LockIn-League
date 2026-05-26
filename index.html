@@ -6,19 +6,61 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <!-- login page -->
+<div id="loginpage" class="loginpage">
+<div id="loginpage" class="loginpage">
+
+  <!-- decorative stickers -->
+  <span class="sticker stickerone">📚</span>
+  <span class="sticker stickertwo">✏️</span>
+  <span class="sticker stickerthree">⏰</span>
+  <span class="sticker stickerfour">🌱</span>
+  <span class="sticker stickerfive">🪙</span>
+
+  <div class="logincard">
+    ...
+  </div>
+</div>
+  <div class="logincard">
     <h1>LockIn League</h1>
-    <p>A gamified productivity app for anyone who wants to focus.</p>
-    
+
+    <p class="tagline">Lock in today. Stay one step ahead.</p>
+
+    <h2>Create Your Profile</h2>
+
+    <div class="inputgroup">
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="Enter your email">
+    </div>
+
+    <div class="inputgroup">
+      <label for="username">Username</label>
+      <input type="text" id="username" placeholder="Choose a username">
+    </div>
+
+    <div class="inputgroup">
+      <label for="dob">Date of birth</label>
+      <input type="date" id="dob">
+    </div>
+
+    <button class="primarybutton" onclick="login()">Enter App</button>
+
+    <p id="loginmessage"></p>
+  </div>
+</div>
+
+    <!-- home page -->
+    <div id="homepage" style="display: none;">
     <!--TIMER-->
     <h2>Choose Focus Mode</h2>
     <label for="timer">Timer Mode:</label>
-    <select id="timer">
+    <select id="timer" onchange="checktimer()">
         <option value="25-5">Pomodoro - 25 min focus / 5 min break</option>
         <option value="50-10">Deep Work - 50 min focus / 10 min break</option>
         <option value="custom">Custom</option>
     </select>
 
-    <div id="customtimer">
+    <div id="customtimer" style="display: none;">
         <p>Custom Timer</p>
 
         <label for="focustime">Focus minutes:</label>
@@ -60,7 +102,7 @@
 
   <p id="message">Ready to lock in?</p>
 
-
+</div>
     <script src="script.js"></script>
 </body>
 </html>
